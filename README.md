@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Rupesh</h1>
-<h3 align="center">Go Backend Engineer</h3>
+<h1>Hi 👋, I'm Rupesh</h1>
+<h3>Go Backend Engineer</h3>
 
 - 🔭 I’m currently working on **MMM - Money Making Machine**
 
